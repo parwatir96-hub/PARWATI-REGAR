@@ -1,0 +1,6 @@
+{
+  "name": "TicTac",
+  "description": "A modern, offline Tic-Tac-Toe game with a futuristic 3D neon-glow aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
